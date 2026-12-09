@@ -21,7 +21,7 @@ task build
 
 ## Prerequisites
 
-- Go 1.27 or later
+- Go 1.27.5 or later
 - AWS credentials configured (via `~/.aws/credentials` or environment variables)
 - Appropriate IAM permissions to list CloudFormation stacks
 
